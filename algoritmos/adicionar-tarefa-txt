@@ -1,0 +1,27 @@
+ALGORITMO AdicionarTarefa
+
+VARIAVEIS
+nomeTarefa: TEXTO
+listaTarefas: LISTA
+
+INICIO
+
+listaTarefas <- LISTA VAZIA
+
+ESCREVER "Introduza o nome da tarefa"
+
+LER nomeTarefa
+
+SE nomeTarefa = "" ENTAO
+
+    ESCREVER "O nome da tarefa e obrigatorio"
+
+SENAO
+
+    ADICIONAR nomeTarefa A listaTarefas
+
+    ESCREVER "Tarefa adicionada com sucesso"
+
+FIM SE
+
+FIM

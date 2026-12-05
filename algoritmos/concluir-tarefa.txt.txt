@@ -1,0 +1,39 @@
+ALGORITMO ConcluirTarefa
+
+VARIAVEIS
+nomeTarefa: TEXTO
+tarefaEncontrada: LOGICO
+tarefa: REGISTO
+listaTarefas: LISTA
+
+INICIO
+
+tarefaEncontrada <- FALSO
+
+ESCREVER "Introduza o nome da tarefa"
+
+LER nomeTarefa
+
+PARA CADA tarefa NA listaTarefas FAZER
+
+    SE tarefa.nome = nomeTarefa ENTAO
+
+        tarefa.estado <- "Concluida"
+
+        tarefaEncontrada <- VERDADEIRO
+
+    FIM SE
+
+FIM PARA
+
+SE tarefaEncontrada = VERDADEIRO ENTAO
+
+    ESCREVER "Tarefa concluida com sucesso"
+
+SENAO
+
+    ESCREVER "Tarefa nao encontrada"
+
+FIM SE
+
+FIM
