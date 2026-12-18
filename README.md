@@ -1,49 +1,56 @@
-TaskFlow
+# TaskFlow
 
-Descrição do projeto
+## Descricao do projeto
 
-O TaskFlow é um projeto de gestão de tarefas que pretende ajudar os utilizadores a organizar as suas atividades de forma simples e eficiente.
+O TaskFlow e um projeto de gestao de tarefas que permite organizar atividades de forma simples.
 
-Objetivos
+## Objetivos
 
-Permitir adicionar tarefas.
+- Adicionar tarefas.
+- Consultar tarefas.
+- Editar tarefas.
+- Concluir tarefas.
+- Eliminar tarefas.
 
-Permitir concluir tarefas.
+## Modulo 1 - Algoritmos e Fluxogramas
 
-Facilitar a organização das atividades.
+Nesta etapa foram desenvolvidos:
 
-Funcionalidades previstas
+- Algoritmo para adicionar uma tarefa.
+- Algoritmo para concluir uma tarefa.
+- Fluxograma do processo de adicionar tarefa.
 
-Adicionar uma nova tarefa.
+## Modulo 2 - Interface HTML
 
-Verificar se o nome da tarefa foi preenchido.
+Nesta etapa foi criada uma interface web utilizando HTML.
 
-Concluir uma tarefa existente.
+A interface inclui:
 
-Informar o utilizador sobre o resultado das operações.
+- Formulario para adicionar tarefas.
+- Campos para titulo, descricao, data limite e prioridade.
+- Lista com tres tarefas ficticias.
+- Indicacao do estado de cada tarefa.
+- Botoes para editar, concluir e eliminar tarefas.
+- Estrutura semantica e acessivel.
 
-Conteúdos da Etapa 01
+## Como visualizar a aplicacao
 
-Nesta primeira etapa são desenvolvidos:
+1. Abrir a pasta principal do projeto.
+2. Localizar o ficheiro index.html.
+3. Abrir o ficheiro num navegador web.
 
-Algoritmo para adicionar uma tarefa.
+## Tecnologias e ferramentas
 
-Algoritmo para concluir uma tarefa.
+- HTML5
+- Visual Studio Code
+- Git
+- GitHub
+- diagrams.net
 
-Fluxograma do algoritmo para adicionar uma tarefa.
+## Validacao
 
-Documentação do projeto.
+O ficheiro index.html foi validado no W3C Nu HTML Checker, sem erros ou avisos.
 
-Ferramentas utilizadas
+## Estado do projeto
 
-Visual Studio Code
-
-Git
-
-GitHub
-
-diagrams.net
-
-Estado do projeto
-
-Em desenvolvimento — Etapa 01.
+Modulos 1 e 2 desenvolvidos.

@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Aplicacao TaskFlow para organizar e gerir tarefas.">
+    <title>TaskFlow | Gestao de Tarefas</title>
+</head>
+<body>
+
+    <header>
+        <h1>TaskFlow</h1>
+        <p>Organize as suas tarefas de forma simples.</p>
+
+        <nav aria-label="Navegacao principal">
+            <ul>
+                <li><a href="#nova-tarefa">Nova tarefa</a></li>
+                <li><a href="#lista-tarefas">Lista de tarefas</a></li>
+                <li><a href="#sobre">Sobre o projeto</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="nova-tarefa">
+            <h2>Adicionar tarefa</h2>
+
+            <form action="#" method="get">
+                <div>
+                    <label for="titulo">Titulo da tarefa:</label>
+                    <input type="text" id="titulo" name="titulo" required maxlength="100">
+                </div>
+
+                <div>
+                    <label for="descricao">Descricao:</label>
+                    <textarea id="descricao" name="descricao" required></textarea>
+                </div>
+
+                <div>
+                    <label for="data-limite">Data limite:</label>
+                    <input type="date" id="data-limite" name="data-limite" required>
+                </div>
+
+                <div>
+                    <label for="prioridade">Prioridade:</label>
+                    <select id="prioridade" name="prioridade" required>
+                        <option value="">Selecione uma prioridade</option>
+                        <option value="baixa">Baixa</option>
+                        <option value="media">Media</option>
+                        <option value="alta">Alta</option>
+                    </select>
+                </div>
+
+                <button type="submit">Adicionar tarefa</button>
+            </form>
+        </section>
+
+        <section id="lista-tarefas">
+            <h2>Lista de tarefas</h2>
+
+            <article>
+                <h3>Preparar trabalho de HTML</h3>
+                <p>Concluir a estrutura da pagina TaskFlow.</p>
+                <p>Data limite: <time datetime="2026-12-19">19/12/2026</time></p>
+                <p>Prioridade: Alta</p>
+                <p>Estado: Pendente</p>
+
+                <button type="button">Editar tarefa</button>
+                <button type="button">Marcar como concluida</button>
+                <button type="button">Eliminar tarefa</button>
+            </article>
+
+            <article>
+                <h3>Rever os algoritmos</h3>
+                <p>Verificar os algoritmos criados no Modulo 1.</p>
+                <p>Data limite: <time datetime="2026-12-20">20/12/2026</time></p>
+                <p>Prioridade: Media</p>
+                <p>Estado: Concluida</p>
+
+                <button type="button">Editar tarefa</button>
+                <button type="button">Marcar como pendente</button>
+                <button type="button">Eliminar tarefa</button>
+            </article>
+
+            <article>
+                <h3>Atualizar documentacao</h3>
+                <p>Atualizar o README com informacoes do Modulo 2.</p>
+                <p>Data limite: <time datetime="2026-12-21">21/12/2026</time></p>
+                <p>Prioridade: Baixa</p>
+                <p>Estado: Pendente</p>
+
+                <button type="button">Editar tarefa</button>
+                <button type="button">Marcar como concluida</button>
+                <button type="button">Eliminar tarefa</button>
+            </article>
+        </section>
+
+        <section id="sobre">
+            <h2>Sobre o TaskFlow</h2>
+            <p>O TaskFlow e um projeto de gestao de tarefas desenvolvido em HTML.</p>
+            <p>Esta versao apresenta a estrutura da interface e as operacoes de gestao de tarefas.</p>
+        </section>
+    </main>
+
+    <footer>
+        <p>TaskFlow - Projeto desenvolvido no ambito do curso.</p>
+    </footer>
+
+</body>
+</html>
